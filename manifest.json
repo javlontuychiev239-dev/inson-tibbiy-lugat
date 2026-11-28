@@ -27,5 +27,12 @@
       "type": "image/png",
       "purpose": "maskable"
     }
-  ]
+  ],
+  "id": "./",
+  "categories": [
+    "medical",
+    "education",
+    "reference"
+  ],
+  "dir": "ltr"
 }
