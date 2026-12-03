@@ -1,7 +1,7 @@
 /* Тиббий луғат — Service Worker.
    HTML (саҳифа): аввал тармоқдан олинади (янги версия дарров кўринади), алоқа бўлмаса — кешдан.
    Расмлар, манифест, PDF: аввал кешдан (тез), орқа фонда янгиланади. */
-const CACHE='lugat-v32';
+const CACHE='lugat-v34';
 const SHELL=['./','index.html','manifest.json','favicon.png','apple-touch-icon.png','icon-192.png','icon-512.png','icon-maskable.png','logo.png'];
 self.addEventListener('install',e=>{
   e.waitUntil(caches.open(CACHE).then(c=>Promise.all(SHELL.map(u=>c.add(new Request(u,{cache:'reload'})).catch(()=>{})))).then(()=>self.skipWaiting()));
